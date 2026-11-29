@@ -1,2 +1,2 @@
-commitizen~=4.19.3
+commitizen~=4.20.1
 pre_commit~=4.7.0
